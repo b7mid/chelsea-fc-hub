@@ -105,7 +105,7 @@ $csrfJson = json_encode($csrfToken, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNIC
       <div class="kpi"><div class="kpi-label">Live League Standing</div><div class="kpi-val" id="kpi-pos">--</div><div class="kpi-sub" id="kpi-record">Fetching live table...</div></div>
       <div class="kpi"><div class="kpi-label">Latest Completed Match</div><div class="kpi-val" id="kpi-last-score">--</div><div class="kpi-sub" id="kpi-last-meta">Fetching latest result...</div></div>
       <div class="kpi"><div class="kpi-label">Next Scheduled Fixture</div><div class="kpi-val" id="kpi-next-match" style="font-size:1.15rem;">--</div><div class="kpi-sub" id="kpi-next-meta">Fetching schedule...</div></div>
-      <div class="kpi"><div class="kpi-label">Scale-O-Meter Peak</div><div class="kpi-val" id="kpi-scale-peak" style="font-size:1.25rem;">--</div><div class="kpi-sub" id="kpi-scale-sub">Hard → Extreme ranking</div></div>
+      <div class="kpi"><div class="kpi-label">Scale-O-Meter Peak</div><div class="kpi-val" id="kpi-scale-peak" style="font-size:1.25rem;">--</div><div class="kpi-sub" id="kpi-scale-sub">Hard to Extreme ranking</div></div>
     </div>
     <nav class="tabs">
       <button class="tab active" onclick="switchTab('matchday', this)">Results &amp; Fixtures</button>
@@ -127,8 +127,8 @@ $csrfJson = json_encode($csrfToken, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNIC
       </div>
     </section>
     <section id="tab-scale" class="hidden">
-      <div class="section-hero"><img id="hero-scale" alt="Stamford Bridge pitch and stands" /><div class="section-hero-overlay"><div class="section-hero-tag">Hard → Extreme Difficulty Index</div><div class="section-hero-title">Upcoming Fixture Scale-O-Meter</div></div></div>
-      <div class="card"><h2><span>Upcoming Opponents Ranked Hard → Extreme</span><span style="font-size:0.75rem;color:var(--muted);">Opponent Rank · Points · GD · Venue</span></h2><div id="scale-meter-list"></div></div>
+      <div class="section-hero"><img id="hero-scale" alt="Stamford Bridge pitch and stands" /><div class="section-hero-overlay"><div class="section-hero-tag">Hard to Extreme Difficulty Index</div><div class="section-hero-title">Upcoming Fixture Scale-O-Meter</div></div></div>
+      <div class="card"><h2><span>Upcoming Opponents Ranked Hard to Extreme</span><span style="font-size:0.75rem;color:var(--muted);">Opponent Rank · Points · GD · Venue</span></h2><div id="scale-meter-list"></div></div>
     </section>
     <section id="tab-table" class="hidden">
       <div class="section-hero"><img id="hero-table" alt="Stamford Bridge West Stand" /><div class="section-hero-overlay"><div class="section-hero-tag">Division Standings</div><div class="section-hero-title">Live League Table</div></div></div>
@@ -146,7 +146,7 @@ $csrfJson = json_encode($csrfToken, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNIC
       <div class="section-hero"><img id="hero-history" alt="Stamford Bridge heritage" /><div class="section-hero-overlay"><div class="section-hero-tag">Since 1905</div><div class="section-hero-title">Honours, Chronicle &amp; Club Icons</div></div></div>
       <div class="card"><h2><span>Stamford Bridge Trophy Cabinet</span><span style="font-size:0.75rem;color:var(--muted);">31 Major Honours</span></h2><div class="trophy-grid" id="trophy-grid"></div></div>
       <div class="grid-2">
-        <div class="card"><h2><span>Chelsea FC Chronicle (1905–Present)</span></h2><div id="history-list"></div></div>
+        <div class="card"><h2><span>Chelsea FC Chronicle (1905-Present)</span></h2><div id="history-list"></div></div>
         <div class="card"><h2><span>Hall of Stamford Bridge Legends</span></h2><div id="legends-list"></div></div>
       </div>
     </section>
@@ -155,7 +155,7 @@ $csrfJson = json_encode($csrfToken, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNIC
       <div id="auth-session-card" class="card hidden"><h2><span>Active Fan Profile</span></h2><p id="session-details" style="margin-bottom:1rem;"></p><button class="btn" onclick="logoutUser()">Sign Out</button></div>
       <div id="auth-forms" class="grid-2">
         <div class="card"><h2><span>Sign In (MySQL `chelsea_users`)</span></h2><form onsubmit="submitLogin(event)"><div class="field"><label>Username or Email</label><input id="login-identity" required /></div><div class="field"><label>Password</label><input id="login-password" type="password" required /></div><button type="submit" class="btn-gold">Sign In</button><div id="login-msg" class="msg"></div></form></div>
-        <div class="card"><h2><span>Register Supporter Account</span></h2><form onsubmit="submitRegister(event)"><div class="field"><label>Username</label><input id="reg-username" required /></div><div class="field"><label>Email</label><input id="reg-email" type="email" required /></div><div class="field"><label>Password (min 8 chars)</label><input id="reg-password" type="password" minlength="8" required /></div><div class="field"><label>Favorite Era</label><select id="reg-era"><option>1905–1971 Early &amp; Cup Glory</option><option>1997–2003 Continental Bridge</option><option selected>2004–2021 Golden Era</option><option>2025–Present Modern Era</option></select></div><button type="submit" class="btn">Create Account</button><div id="reg-msg" class="msg"></div></form></div>
+        <div class="card"><h2><span>Register Supporter Account</span></h2><form onsubmit="submitRegister(event)"><div class="field"><label>Username</label><input id="reg-username" required /></div><div class="field"><label>Email</label><input id="reg-email" type="email" required /></div><div class="field"><label>Password (min 8 chars)</label><input id="reg-password" type="password" minlength="8" required /></div><div class="field"><label>Favorite Era</label><select id="reg-era"><option>1905-1971 Early &amp; Cup Glory</option><option>1997-2003 Continental Bridge</option><option selected>2004-2021 Golden Era</option><option>2025-Present Modern Era</option></select></div><button type="submit" class="btn">Create Account</button><div id="reg-msg" class="msg"></div></form></div>
       </div>
     </section>
     <footer>Carefree · Live-Fetched Match, Scale-O-Meter, Table, Roster, RSS &amp; MySQL DB · CSRF &amp; SSL Protected · MIT License</footer>
@@ -187,7 +187,7 @@ $csrfJson = json_encode($csrfToken, JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_UNIC
       document.getElementById('news-preview').innerHTML = renderNews((state.news || []).slice(0, 4));
       document.getElementById('news-full').innerHTML = renderNews(state.news || []);
       document.getElementById('trophy-grid').innerHTML = (state.trophies || []).map(t => `<div class="trophy-box"><div class="trophy-count">${esc(t.count)}×</div><div style="font-weight:700;margin:0.2rem 0;">${esc(t.title)}</div><div style="font-size:0.78rem;color:var(--muted);">${esc(t.years)}</div></div>`).join('');
-      document.getElementById('history-list').innerHTML = (state.history || []).map(h => `<div class="timeline-item"><div class="timeline-year">${esc(h.year)} — ${esc(h.era)}</div><div style="font-size:0.86rem;color:var(--muted);margin-top:0.2rem;">${esc(h.desc)}</div></div>`).join('');
+      document.getElementById('history-list').innerHTML = (state.history || []).map(h => `<div class="timeline-item"><div class="timeline-year">${esc(h.year)} - ${esc(h.era)}</div><div style="font-size:0.86rem;color:var(--muted);margin-top:0.2rem;">${esc(h.desc)}</div></div>`).join('');
       document.getElementById('legends-list').innerHTML = (state.legends || []).map(l => `<div class="news-item"><div style="display:flex;justify-content:space-between;"><strong>${esc(l.name)}</strong><span style="color:var(--gold);font-size:0.8rem;font-weight:700;">${esc(l.role)}</span></div><div class="news-desc">${esc(l.stat)}</div></div>`).join('');
     }
     function switchTab(name, btn) { document.querySelectorAll('.tab').forEach(t => t.classList.remove('active')); btn.classList.add('active'); ['matchday', 'scale', 'table', 'squad', 'news', 'history', 'account'].forEach(id => document.getElementById('tab-' + id).classList.toggle('hidden', id !== name)); }
