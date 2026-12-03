@@ -49,7 +49,7 @@ $csrfJson = json_encode(getCsrfToken(), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_
     .card { background: var(--surface); border: 1px solid var(--border); border-radius: 18px; padding: 1.35rem; margin-bottom: 1.25rem; }
     .card h2 { font-family: 'Cinzel', serif; font-size: 1.08rem; color: var(--gold); margin-bottom: 1rem; display: flex; justify-content: space-between; align-items: center; }
     table { width: 100%; border-collapse: collapse; font-size: 0.86rem; }
-    th { text-align: left; color: var(--muted); padding: 0.55rem 0.45rem; border-bottom: 1px solid var(--border); }
+    th { text-align: left; color: var(--muted); font-weight: 600; padding: 0.55rem 0.45rem; border-bottom: 1px solid var(--border); }
     td { padding: 0.62rem 0.45rem; border-bottom: 1px solid rgba(56,114,206,0.14); }
     tr.chelsea-row { background: rgba(3, 70, 148, 0.35); font-weight: 700; }
     .badge { display: inline-block; padding: 0.16rem 0.52rem; border-radius: 6px; font-weight: 700; font-size: 0.74rem; font-family: 'JetBrains Mono', monospace; }
@@ -61,6 +61,7 @@ $csrfJson = json_encode(getCsrfToken(), JSON_UNESCAPED_SLASHES | JSON_UNESCAPED_
     .scale-fill { height: 100%; border-radius: 999px; }
     .news-item { padding: 0.9rem; border-radius: 12px; background: rgba(4, 11, 26, 0.68); border: 1px solid rgba(56,114,206,0.2); margin-bottom: 0.75rem; }
     .news-item a { color: #fff; text-decoration: none; font-weight: 700; font-size: 0.94rem; }
+    .news-item a:hover { color: var(--gold); }
     .news-meta { font-size: 0.74rem; color: var(--gold); margin-top: 0.25rem; }
     .news-desc { font-size: 0.82rem; color: var(--muted); margin-top: 0.35rem; }
     .timeline-item { border-left: 2px solid var(--gold); padding-left: 1rem; margin-bottom: 1rem; }
